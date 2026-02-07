@@ -201,7 +201,7 @@ export default function App() {
 
                <FadeIn delay={100}>
                   <h1 className="text-5xl md:text-8xl font-medium tracking-[-0.03em] mb-8 leading-[1] text-white">
-                     Aprovação médica<br />
+                     Aprovação na residência médica<br />
                      é uma ciência<span className="text-brand-accent">.</span>
                   </h1>
                </FadeIn>
@@ -214,15 +214,9 @@ export default function App() {
 
                <FadeIn delay={300}>
                   <div className="flex flex-col items-center">
-                     <div className="relative flex flex-col sm:flex-row items-center gap-6">
-                        <Button onClick={scrollToContact}>
-                           Aplicar agora
-                        </Button>
-                        <div className="sm:absolute sm:left-full sm:ml-8 flex items-center gap-4 text-sm text-slate-500 font-medium whitespace-nowrap">
-                           <div className="w-px h-8 bg-white/10 hidden sm:block"></div>
-                           <span className="cursor-pointer hover:text-white transition-colors" onClick={scrollToContact}>Ver metodologia</span>
-                        </div>
-                     </div>
+                     <Button onClick={scrollToContact}>
+                        Aplicar agora
+                     </Button>
                   </div>
                </FadeIn>
             </div>
